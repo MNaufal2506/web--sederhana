@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Bugatti Chiron Super Sport",
+    "brand": "Bugatti",
+    "type": "Hypercar",
+    "year": 2024,
+    "description": "High-speed hypercar engineered for extreme top speed performance and luxury.",
+    "imageUrl": "https://i.pinimg.com/736x/21/d8/35/21d8357cf530e786fca2fd0cfa2592d4.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1600,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "490 km/h"
+    },
+    "features": ["Active Aerodynamics", "Carbon Monocoque", "Luxury Interior", "High-Speed Stability"],
+    "color": "#0A0A0A"
+  },
+  {
+    "id": 2,
+    "name": "Bugatti Chiron Pur Sport",
+    "brand": "Bugatti",
+    "type": "Hypercar Track",
+    "year": 2023,
+    "description": "Track-focused Chiron with aggressive aerodynamics and lightweight setup.",
+    "imageUrl": "https://i.pinimg.com/736x/a2/3f/22/a23f221399abde0ecb6acfbc13423d51.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1500,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "350 km/h"
+    },
+    "features": ["Track Aero", "Titanium Exhaust", "Sport Suspension", "Lightweight Wheels"],
+    "color": "#1E1E1E"
+  },
+  {
+    "id": 3,
+    "name": "Bugatti Mistral",
+    "brand": "Bugatti",
+    "type": "Roadster Hypercar",
+    "year": 2024,
+    "description": "Final W16 roadster model with open-top luxury and extreme performance.",
+    "imageUrl": "https://i.pinimg.com/736x/15/4f/a6/154fa631832e5c94cee33c3676d0d232.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1600,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "420 km/h"
+    },
+    "features": ["Open Roof Design", "Luxury Cabin", "Carbon Body", "Hypercar Performance"],
+    "color": "#0D1B2A"
+  },
+  {
+    "id": 4,
+    "name": "Bugatti Bolide",
+    "brand": "Bugatti",
+    "type": "Track Hypercar",
+    "year": 2024,
+    "description": "Extreme track-only hypercar built for maximum speed-to-weight ratio.",
+    "imageUrl": "https://i.pinimg.com/736x/5a/af/68/5aaf68fd6b7c71f8d09898e5d1fe2127.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1600,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "500+ km/h"
+    },
+    "features": ["Track Only", "Ultra Lightweight", "Extreme Aero", "Racing Cockpit"],
+    "color": "#111111"
+  },
+  {
+    "id": 5,
+    "name": "Bugatti Centodieci",
+    "brand": "Bugatti",
+    "type": "Limited Hypercar",
+    "year": 2023,
+    "description": "Limited edition tribute to EB110 with futuristic design and power.",
+    "imageUrl": "https://i.pinimg.com/1200x/83/16/8c/83168c29ef80b461f09b27884d0cf5b3.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1600,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "380 km/h"
+    },
+    "features": ["Limited Edition", "EB110 Tribute", "Carbon Body", "Luxury Interior"],
+    "color": "#FFFFFF"
+  },
+  {
+    "id": 6,
+    "name": "Bugatti Divo",
+    "brand": "Bugatti",
+    "type": "Track Hypercar",
+    "year": 2022,
+    "description": "Corner-focused hypercar with enhanced handling and downforce.",
+    "imageUrl": "https://i.pinimg.com/1200x/16/11/4f/16114fb4ab82806cbf4b5ad9cc7de025.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1500,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "380 km/h"
+    },
+    "features": ["High Downforce", "Track Handling", "Limited Edition", "Carbon Aero"],
+    "color": "#2C2C2C"
+  },
+  {
+    "id": 7,
+    "name": "Bugatti Chiron Sport",
+    "brand": "Bugatti",
+    "type": "Hypercar",
+    "year": 2022,
+    "description": "Sport-oriented Chiron variant with improved handling dynamics.",
+    "imageUrl": "https://i.pinimg.com/1200x/79/7a/e1/797ae11016a8c7015e7bbc15fc48c67a.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1500,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "420 km/h"
+    },
+    "features": ["Sport Mode", "Carbon Fiber", "Luxury Interior", "High Performance"],
+    "color": "#1B263B"
+  },
+  {
+    "id": 8,
+    "name": "Bugatti La Voiture Noire",
+    "brand": "Bugatti",
+    "type": "One-Off Hypercar",
+    "year": 2021,
+    "description": "One-off luxury hypercar inspired by Bugatti Type 57 SC Atlantic.",
+    "imageUrl": "https://i.pinimg.com/736x/6a/12/3c/6a123c6179ef624645b54a00b162be66.jpg",
+    "specs": {
+      "engine": "8.0L Quad-Turbo W16",
+      "horsepower": 1500,
+      "transmission": "7-Speed Dual Clutch",
+      "drivetrain": "AWD",
+      "topSpeed": "420 km/h"
+    },
+    "features": ["One-Off Design", "Luxury Craftsmanship", "Carbon Body", "Exclusive Interior"],
+    "color": "#000000"
+  }
+]

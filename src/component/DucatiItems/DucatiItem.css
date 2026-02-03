@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  height: 400px;
+  background-color: #101010;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 20px;
+  padding: 20px;
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6);
+}
+
+.card img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card h1 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 600;
+  color: white;
+  padding-top: 20px;
+  font-size: 20px;
+}
+
+.desc {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.75);
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+
+  opacity: 0;
+  transform: translateY(100%);
+  transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+
+.card:hover .desc {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card p {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: white;
+  padding-top: 15px;
+  font-size: 12px;
+}
